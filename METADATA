@@ -5,11 +5,12 @@ third_party {
     type: HOMEPAGE
     value: "http://simpligility.github.io/ksoap2-android/"
   }
-  url {
-    type: ARCHIVE
-    value: "https://github.com/simpligility/ksoap2-android/archive/3.0.0-RC.2.zip"
+  identifier {
+    type: "Git"
+    value: "https://github.com/simpligility/ksoap2-android.git"
+    version: "bf4e67df641c386cbd91ddae5db7f3c49956a55b"
+    closest_version: "3.0.0-RC.2"
   }
-  version: "bf4e67df641c386cbd91ddae5db7f3c49956a55b"
   license_type: NOTICE
   last_upgrade_date {
     year: 2014
